@@ -4,9 +4,9 @@ Sync time without ordinal index
 Sync times on ordinals.com from block 0 to 750000:
 
 
-| date | sync time | change | commit |
+| date | sync time | commit | notes |
 | --- | --- | --- | --- |
-| 2022-11-24 | 11 hours 45 minutes | initial benchmark | bad112f89594af399d3ce8b5a094a6c80289f4b1 |
+| 2022-11-24 | 11 hours 45 minutes | bad112f89594af399d3ce8b5a094a6c80289f4b1 | inscriptions disabled |
 
 
 Sync Time with ordinal index
