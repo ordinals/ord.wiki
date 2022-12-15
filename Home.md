@@ -24,3 +24,4 @@ Sync times on ordinals.com from block 0 to 758607:
 | 2022-11-21 | 15 hours 50 minutes | performance regression | 3916d4b40a9bd2c7ec8f64e7993ade31e3418188 | 
 | 2022-11-22 | 15 hours 23 minutes | track commit times | c25c380977daf75f794e314b7805639e260b7607 | 
 | 2022-11-23 | 13 hours 58 minutes | non-zeroing redb | c3351fea120141ab4f8dea2bb22766d0350a08a3 |
+| 2022-12-15 | 11 hours 13 minutes | inscriptions | 840859e9d8a36c19ef5dfab6a20265d2c58bd278 |
