@@ -25,4 +25,5 @@ Sync times on ordinals.com from block 0 to 758607:
 | 2022-11-22 | 15 hours 23 minutes | track commit times | c25c380977daf75f794e314b7805639e260b7607 | 
 | 2022-11-23 | 13 hours 58 minutes | non-zeroing redb | c3351fea120141ab4f8dea2bb22766d0350a08a3 |
 | 2022-12-15 | 11 hours 13 minutes | inscriptions | 840859e9d8a36c19ef5dfab6a20265d2c58bd278 |
-| 2022-01-08 | 16 hours 12 minutes | use value cache | ff165d02ba5ba5ccce8e10f41f7809655f17f78c |
+| 2022-01-08 | 16 hours 12 minutes | use value table | ff165d02ba5ba5ccce8e10f41f7809655f17f78c |
+| 2022-01-09 | 14 hours 0 minutes | use value cache | bdafc127ecb3995e8d2af7d0f97b3eb57874600b |
